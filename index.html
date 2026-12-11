@@ -1,36 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
-
-
-<body bgcolor="#000000">
-    
-    <script src="BeepBox_files/beepbox_editor_with_help.js"></script>
-
-	<div class="centerDiv" style="width: 700px">
-
-		<div id="beepboxEditorContainer" style="width: 100px; height: 645px;"></div>
-
-	</div>
-
-	<!--
-Instead of loading js beepbox editor interface directly, test for browser support.
-<script type="text/javascript" src="beepbox_editor.js"></script>
--->
-
-    <script type="text/javascript">
-        
-        
-
-//        alert(window.AudioContext);
-
-			// Go ahead and load js beepbox editor interface:
-			var fileref = document.createElement("script");
-			fileref.setAttribute("src", "BeepBox_files/beepbox_editor_with_help.js");
-			document.getElementsByTagName("head")[0].appendChild(fileref);
-
-
-	</script>
-
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tone / 01</title>
+</head>
+<body>
+    <div id="beepboxEditorContainer"></div>
+    <script src="BeepBox_files/myBeepBox.js"></script>
 </body>
-
 </html>
